@@ -1,4 +1,8 @@
-## Hi there 👋
+<h1 align="center">Hi there👋, I'm Aleksander Niedźwiedź</h1>
+
+- 📫 Email **aleksander@niedzwiedz.dev**
+- Website **[niedzwiedz.dev](https://niedzwiedz.dev)**
+- LinkedIn **[linkedin.com/in/aleksander-niedzwiedz](https://linkedin.com/in/aleksander-niedzwiedz)**
 
 <!--
 **aleksander-niedzwiedz/aleksander-niedzwiedz** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
